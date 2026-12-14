@@ -1,43 +1,38 @@
-// A self-contained simulation. No clipboard access or global keyboard handlers.
-const rows = Array.from(document.querySelectorAll('.picker li'));
-const choices = rows.map(row => row.lastChild.textContent);
-const count = document.getElementById('count');
-const note = document.getElementById('pasted');
-const statusLine = document.getElementById('status');
-const next = document.getElementById('next');
-const paste = document.getElementById('paste');
-let selected = 0;
-let pasted = false;
+// Sample data only. No system clipboard access or global keyboard listeners.
+const samples = ['10:30 AM', 'Saturday', 'Willow Café'];
+const card = document.querySelector('.preview');
+const count = document.querySelector('#count');
+const text = document.querySelector('#copy');
+const command = document.querySelector('#paste');
+const v = document.querySelector('#next');
+const caption = document.querySelector('figcaption');
+let index = 0;
+let done = false;
 let timer;
-function select(index) {
-  selected = index;
-  pasted = false;
-  note.textContent = '';
-  rows.forEach((row,i) => row.classList.toggle('selected',i === index));
-  count.textContent = `${index + 1} of ${rows.length}`;
-  paste.textContent = 'Release to paste';
+function cycle() {
+  index = done ? 0 : (index + 1) % samples.length;
+  done = false;
+  card.classList.remove('done');
+  text.textContent = samples[index];
+  count.textContent = `${index + 1} of 3 · ${index ? 'Previous copy' : 'Most recent'}`;
+  caption.textContent = 'Tap V to cycle. Tap ⌘ to paste.';
 }
-function commit() {
-  note.textContent = choices[selected];
-  pasted = true;
-  paste.textContent = 'Try again';
+function paste() {
+  if (done) {cycle();return;}
+  done = true;
+  card.classList.add('done');
+  count.textContent = 'Pasted in this demo';
+  caption.textContent = 'Tap V to try again.';
 }
-next.addEventListener('click', () => {
-  clearTimeout(timer);
-  select(pasted ? 0 : (selected + 1) % rows.length);
-  statusLine.textContent = `Selected ${choices[selected]}. This demo uses sample text only.`;
-});
-paste.addEventListener('click', () => {
-  clearTimeout(timer);
-  if (pasted) {select(0); statusLine.textContent='Try the buttons with sample text.'; return;}
-  commit();
-  statusLine.textContent = `Pasted “${choices[selected]}” in the example only.`;
-});
-// Play one short example. Any interaction hands control to the visitor.
-function play() {
-  if (selected < 2) { select(selected + 1); timer = setTimeout(play,1150); }
-  else commit();
+v.addEventListener('click',cycle);
+command.addEventListener('click',paste);
+const stop = () => {clearTimeout(timer);command.classList.remove('down');v.classList.remove('down');};
+for (const event of ['focusin','pointerdown','click']) card.parentElement.addEventListener(event,stop,true);
+// Demonstrate one cycle, then leave the controls to the visitor.
+function demo() {
+  if (index === 2) {stop();paste();return;}
+  command.classList.add('down');v.classList.add('down');cycle();
+  setTimeout(()=>v.classList.remove('down'),180);
+  timer = setTimeout(demo,1150);
 }
-const demo = document.querySelector('.playground');
-for (const action of ['pointerdown','focusin']) demo.addEventListener(action,()=>clearTimeout(timer));
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setTimeout(play,1200);
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setTimeout(demo,1400);

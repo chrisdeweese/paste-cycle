@@ -4,7 +4,7 @@
 
 ![Animated demo: three taps step through a time, a day, and a café name. Releasing Command pastes only Willow Café.](docs/demo.svg)
 
-**[Download the macOS preview](https://github.com/chrisdeweese/paste-cycle/releases/tag/v0.1.0)** · macOS 15.4+ · Apple silicon and Intel · [Build from source](#build-from-source)
+**[Download the macOS preview](https://github.com/chrisdeweese/paste-cycle/releases/tag/v0.1.0)** · [Try the demo](https://pastecycle.vercel.app/) · macOS 15.4+ · Apple silicon and Intel · [Build from source](#build-from-source)
 
 ## Get started
 
