@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 · December 14, 2026
+
+- The universal Mac download is now signed with Developer ID and notarized by Apple. The notarization ticket is stapled to the app.
+- No clipboard behavior changes. Quit the earlier preview before replacing it. macOS may ask for permission again.
+
 ## 0.1.0 · Public preview
 
 - Cycle through up to 20 recent copies with Command-V. Release to paste once, or press Escape to cancel.
