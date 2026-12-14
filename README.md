@@ -4,11 +4,11 @@
 
 ![Animated demo: three taps step through a time, a day, and a café name. Releasing Command pastes only Willow Café.](docs/demo.svg)
 
-**[Download the macOS preview](https://github.com/chrisdeweese/paste-cycle/releases/tag/v0.1.0)** · [Try the demo](https://pastecycle.vercel.app/) · macOS 15.4+ · Apple silicon and Intel · [Build from source](#build-from-source)
+**[Download for Mac](https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip)** · [Try the demo](https://pastecycle.vercel.app/) · macOS 15.4+ · Apple silicon and Intel · [Build from source](#build-from-source)
 
 ## Get started
 
-1. Unzip **PasteCycle**, move it to **Applications**, and open it. This preview isn't Apple-notarized. If macOS blocks it, [build it locally](#build-from-source) instead.
+1. Unzip **PasteCycle**, move it to **Applications**, and open it. The [official release](https://github.com/chrisdeweese/paste-cycle/releases/tag/v0.1.1) is signed with Developer ID and notarized by Apple. If upgrading, quit the old copy before replacing it.
 2. In **System Settings → Privacy & Security**, enable PasteCycle under **Accessibility** or **Device Control and Data Access**. Allow clipboard access if prompted.
 3. Copy a few things. Try **⌘V** for the newest, or hold **⌘** and tap **V** five times for the fifth. **Esc** cancels.
 
@@ -31,4 +31,4 @@ bash test.sh && bash build.sh
 open build/Release
 ```
 
-Move `PasteCycle.app` to Applications before opening it. [Contributing](CONTRIBUTING.md) · [Report a bug](https://github.com/chrisdeweese/paste-cycle/issues/new)
+Local builds are ad-hoc signed, not notarized. Move `PasteCycle.app` to Applications before opening it. [Contributing](CONTRIBUTING.md) · [Report a bug](https://github.com/chrisdeweese/paste-cycle/issues/new)
