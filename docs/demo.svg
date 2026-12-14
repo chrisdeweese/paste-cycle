@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+  <title id="title">PasteCycle: three taps, one paste</title>
+  <desc id="desc">Hold Command and tap V to preview 10:30 AM, then Saturday, then Willow Café. Release Command to paste only Willow Café.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b39"/><stop offset=".55" stop-color="#132540"/><stop offset="1" stop-color="#113c48"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#41d8c4" stop-opacity=".18"/><stop offset="1" stop-color="#41d8c4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#354767"/><stop offset="1" stop-color="#273957"/></linearGradient>
+    <clipPath id="edge"><rect width="960" height="380" rx="26"/></clipPath>
+  </defs>
+  <style>
+    text { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; fill:#f2f7ff }
+    .label { font-size:15px; font-weight:650; letter-spacing:2px; fill:#9baecb }
+    .line { font-size:24px; font-weight:550 }
+    .small { font-size:18px; fill:#bdd0e4 }
+    .key { font-size:36px; font-weight:600; text-anchor:middle }
+    .no { font-size:17px; font-weight:550; fill:#a2b8cc }
+    .mint {fill:#72ead1}
+    .motion { animation: none 7.8s infinite both }
+    .one,.two,.three,.waiting,.vflash,.cmdflash {opacity:0}
+    .selection {transform:translateY(112px)}
+    @media (prefers-reduced-motion: no-preference) {
+      .one {animation-name:first} .two {animation-name:second} .three {animation-name:third}
+      .selection {animation-name:select} .cmdflash {animation-name:hold} .vflash {animation-name:press}
+      .vkey {animation-name:tap} .waiting {animation-name:wait} .result {animation-name:paste}
+    }
+    @keyframes hold {0%,66%{opacity:1} 69%,100%{opacity:0}}
+    @keyframes tap {0%,6%,25%,29%,48%,52%,100%{transform:translateY(0)} 2%,4%,26%,28%,49%,51%{transform:translateY(5px)}}
+    @keyframes press {0%,8%,24%,32%,47%,55%,100%{opacity:0} 2%,5%,26%,29%,49%,52%{opacity:1}}
+    @keyframes select {0%,24%{transform:translateY(0)} 28%,47%{transform:translateY(56px)} 51%,100%{transform:translateY(112px)}}
+    @keyframes first {0%,24%{opacity:1} 26%,100%{opacity:0}}
+    @keyframes second {0%,25%,49%,100%{opacity:0} 27%,47%{opacity:1}}
+    @keyframes third {0%,48%,68%,100%{opacity:0} 51%,66%{opacity:1}}
+    @keyframes wait {0%,67%{opacity:1} 69%,100%{opacity:0}}
+    @keyframes paste {0%,69%,100%{opacity:0} 72%,97%{opacity:1}}
+  </style>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="380" fill="url(#bg)"/>
+    <ellipse cx="758" cy="325" rx="500" ry="370" fill="url(#glow)"/>
+    <path d="M390 40V340" stroke="#b0d2ff" opacity=".16"/>
+    <g text-anchor="middle">
+      <text x="195" y="74" class="label">PASTECYCLE</text>
+      <g transform="translate(84 114)">
+        <rect y="8" width="116" height="88" rx="17" fill="#091630"/>
+        <rect width="116" height="88" rx="17" fill="url(#tile)" stroke="#5a6a88"/>
+        <rect class="motion cmdflash" width="116" height="88" rx="17" fill="#155659" stroke="#74edd1" stroke-width="2"/>
+        <text class="key" x="58" y="57" style="font-size:41px">⌘</text>
+      </g>
+      <g transform="translate(217 114)"><g class="motion vkey">
+        <rect y="8" width="88" height="88" rx="17" fill="#091630"/>
+        <rect width="88" height="88" rx="17" fill="url(#tile)" stroke="#5a6a88"/>
+        <rect class="motion vflash" width="88" height="88" rx="17" fill="#1c8879" stroke="#74edd1" stroke-width="2"/>
+        <text class="key" x="44" y="57">V</text>
+      </g></g>
+      <g class="motion one"><text x="195" y="268" class="line">Hold ⌘ and tap V</text><text x="195" y="301" class="small">Start with the latest copy.</text></g>
+      <g class="motion two"><text x="195" y="268" class="line">Tap V again</text><text x="195" y="301" class="small">Keep holding ⌘.</text></g>
+      <g class="motion third three"><text x="195" y="268" class="line">One more tap</text><text x="195" y="301" class="small">Preview the third copy.</text></g>
+      <g class="motion result"><text x="195" y="268" class="line mint">Release to paste</text><text x="195" y="301" class="small">Three taps. One paste.</text></g>
+    </g>
+    <text x="442" y="62" class="label">RECENT COPIES</text>
+    <g class="selection motion"><rect x="432" y="82" width="478" height="51" rx="13" fill="#60f2ce" fill-opacity=".12" stroke="#60e5ce" stroke-width="1.5"/><circle cx="880" cy="107" r="5" fill="#6be8ce"/></g>
+    <g class="line"><text x="458" y="115" class="no">1</text><text x="504" y="115">10:30 AM</text><text x="458" y="171" class="no">2</text><text x="504" y="171">Saturday</text><text x="458" y="227" class="no">3</text><text x="504" y="227">Willow Café</text></g>
+    <rect x="432" y="270" width="478" height="70" rx="16" fill="#08182d" fill-opacity=".8" stroke="#39546e"/>
+    <text x="457" y="313" class="line">Meet at</text>
+    <path class="waiting motion" d="M551 291v28" stroke="#71ebd3" stroke-width="2"/>
+    <g class="result motion"><text x="551" y="313" class="line mint">Willow Café</text><path d="M858 305l8 8 17-18" stroke="#72ead1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
