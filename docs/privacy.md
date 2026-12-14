@@ -6,6 +6,10 @@
 - **Accessibility** lets a system event tap recognize Command-V, modifier changes, Escape, and the next input that ends a cycle. PasteCycle sends the resulting paste to the foreground app. It doesn't store typed keys or read document text.
 - History is in memory only. No analytics, accounts, clipboard logs, cloud sync, or network requests. macOS preferences store setup flags, not copies. This doesn't control other clipboard managers, system clipboard history, or Universal Clipboard.
 
+## Website analytics
+
+The PasteCycle website uses DataFast in cookieless mode to measure page visits, referral sources and download clicks. The demo uses sample text. The site's permissions policy disables clipboard access. The native Mac app does not include DataFast or send clipboard data to this website.
+
 ## Limits
 
 History holds up to 20 copies (16 MiB per copy, 64 MiB total payload). Entries can have multiple representations such as formatted text, images, and file references. A reference doesn't back up the original file. Unsupported or oversized items use the normal paste path instead of cycling.

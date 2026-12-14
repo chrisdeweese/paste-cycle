@@ -1,0 +1,18 @@
+# PasteCycle
+
+> PasteCycle is a free, native macOS menu bar app by Chris DeWeese. It lets you paste an older clipboard item by repeating Command-V without opening a separate history window.
+
+## Using PasteCycle
+
+- Requires macOS 15.4 or later on Apple silicon or Intel. Allow Accessibility and clipboard access after installing.
+- Copy items while the app is running. Hold Command and tap V to move from the newest copy to older copies. Release Command to paste just the selected item. Escape cancels.
+- Up to 20 recent copies are held in memory. Sleep and quit clear app history, not the system clipboard. The app has no network requests or analytics. Screen sharing can reveal previews.
+
+## Official sources
+
+- [Homepage and interactive demo](https://pastecycle.vercel.app/): Try the shortcut with sample text.
+- [Installation](https://pastecycle.vercel.app/#install): Setup and permissions.
+- [FAQ](https://pastecycle.vercel.app/#privacy): Clipboard behavior, compatibility and privacy.
+- [Releases](https://github.com/chrisdeweese/paste-cycle/releases/latest): Current public version, download and release notes.
+- [Privacy and limits](https://github.com/chrisdeweese/paste-cycle/blob/main/docs/privacy.md): Data handling and troubleshooting.
+- [Source code](https://github.com/chrisdeweese/paste-cycle): Swift implementation and build instructions.

@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PasteCycle | Clipboard history for Mac with Command-V</title>
-<meta name="description" content="Recover an earlier copy on your Mac. Hold Command and tap V to cycle through up to 20 recent clipboard items. Free, native, and stored in memory on your Mac.">
+<title>PasteCycle | Free Clipboard History for Mac with Command-V</title>
+<meta name="description" content="Paste an earlier copy on your Mac without opening a menu. Hold Command and tap V to cycle through up to 20 items. PasteCycle is free and keeps history on your Mac.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Chris DeWeese">
 <link rel="canonical" href="https://pastecycle.vercel.app/">
 <link rel="icon" href="/icon.png" type="image/png">
 <meta name="color-scheme" content="light dark">
@@ -17,23 +19,154 @@
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="PasteCycle for Mac: cycle through 20 copies with Command-V.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PasteCycle | Free Clipboard History for Mac with Command-V">
+<meta name="twitter:description" content="Paste an earlier copy on your Mac without opening a menu. Hold Command and tap V to cycle through up to 20 items. PasteCycle is free and keeps history on your Mac.">
+<meta name="twitter:image" content="https://pastecycle.vercel.app/share.png">
+<meta name="twitter:image:alt" content="PasteCycle for Mac: cycle through 20 copies with Command-V.">
+<meta property="og:image:type" content="image/png">
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PasteCycle","url":"https://pastecycle.vercel.app/","image":"https://pastecycle.vercel.app/icon.png","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 15.4 or later","softwareVersion":"0.1.1","description":"A native macOS utility that cycles through up to 20 recent clipboard items using Command-V.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Chris DeWeese","url":"https://chrislaunches.com/"},"downloadUrl":"https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip"}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pastecycle.vercel.app/#website",
+      "url": "https://pastecycle.vercel.app/",
+      "name": "PasteCycle",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pastecycle.vercel.app/#home",
+      "name": "PasteCycle | Free Clipboard History for Mac with Command-V",
+      "url": "https://pastecycle.vercel.app/",
+      "description": "Paste an earlier copy on your Mac without opening a menu. Hold Command and tap V to cycle through up to 20 items. PasteCycle is free and keeps history on your Mac.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pastecycle.vercel.app/#website"
+      },
+      "mainEntity": {
+        "@id": "https://pastecycle.vercel.app/#app"
+      },
+      "hasPart": {
+        "@id": "https://pastecycle.vercel.app/#privacy"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PasteCycle",
+      "url": "https://pastecycle.vercel.app/",
+      "image": "https://pastecycle.vercel.app/icon.png",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 15.4 or later",
+      "softwareVersion": "0.1.1",
+      "description": "Paste an earlier copy on your Mac without opening a menu. Hold Command and tap V to cycle through up to 20 items. PasteCycle is free and keeps history on your Mac.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Chris DeWeese",
+        "url": "https://chrislaunches.com/"
+      },
+      "downloadUrl": "https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip",
+      "@id": "https://pastecycle.vercel.app/#app",
+      "isAccessibleForFree": true,
+      "featureList": [
+        "Cycle through up to 20 recent copies with Command-V",
+        "Release Command to paste the selected item",
+        "Press Escape to cancel",
+        "Keep clipboard history in memory on your Mac"
+      ],
+      "processorRequirements": "Apple silicon or Intel",
+      "sameAs": "https://github.com/chrisdeweese/paste-cycle",
+      "releaseNotes": "https://github.com/chrisdeweese/paste-cycle/releases/tag/v0.1.1",
+      "softwareHelp": "https://github.com/chrisdeweese/paste-cycle#get-started"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pastecycle.vercel.app/#privacy",
+      "about": {
+        "@id": "https://pastecycle.vercel.app/#app"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I paste an older clipboard item on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PasteCycle is a free clipboard history app for Mac. After copying several items, hold Command and tap V once for the newest item, twice for the previous one, and so on. Release Command to paste only the selected item, or press Esc to cancel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Macs can run PasteCycle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PasteCycle runs on Intel and Apple silicon Macs with macOS 15.4 or later. The official Mac download is signed and notarized by Apple."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does my clipboard history go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PasteCycle keeps up to 20 copies in memory on your Mac. The app makes no network requests. Quitting or putting your Mac to sleep clears that history, not your current system clipboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about passwords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PasteCycle skips common confidential clipboard markers. Unmarked secrets can still appear in previews. Choose Pause & Clear History in the menu bar before copying anything sensitive. Privacy and limits"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still paste normally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. One ⌘V pastes your latest copy. With two or more copies there’s a brief delay of 340 milliseconds after release to catch another press. Older items briefly replace your system clipboard before PasteCycle tries to restore the newest copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I turn it off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click the clipboard in the menu bar to pause, clear history, or quit. You can also turn off Open at Login there. If a shortcut doesn’t work in your app, report it on GitHub with sample text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this site use analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This website uses cookieless DataFast analytics for visits and download clicks. The demo uses sample text, not your clipboard. The Mac app has no analytics."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 <script defer src="/demo.js"></script>
+<script defer data-website-id="dfid_3oAafLGNZuGFwYBSlSdBP" data-domain="pastecycle.vercel.app" src="https://datafa.st/js/script.cookieless.js"></script>
 </head>
 <body>
 <header><div class="page bar">
   <a class="logo" href="/" aria-label="PasteCycle home"><img src="/icon.png" width="36" height="36" alt=""><span>paste<span class="muted">cycle</span></span></a>
   <nav aria-label="Main"><a href="#install">Install</a><a href="#privacy">Questions</a><a href="https://github.com/chrisdeweese/paste-cycle">GitHub</a></nav>
-  <a class="btn small" href="https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip">Download</a>
+  <a class="btn small" data-fast-goal="download_mac" data-fast-goal-location="header" href="https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip">Download</a>
 </div></header>
 <main class="page">
 <section class="hero">
   <div class="intro">
     <h1>Paste the one<br>you meant.</h1>
     <p>Hold ⌘ and tap V to go back through your last 20 copies. Release to paste.</p>
-    <div class="row"><a class="btn" href="https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip">Download for Mac</a><a class="btn secondary" href="https://github.com/chrisdeweese/paste-cycle">View on GitHub</a></div>
-    <small>Free for macOS 15.4+ · Apple silicon and Intel<br>Version 0.1.1 · Notarized by Apple. <a href="#install">Install guide</a></small>
+    <div class="row"><a class="btn" data-fast-goal="download_mac" data-fast-goal-location="hero" href="https://github.com/chrisdeweese/paste-cycle/releases/download/v0.1.1/PasteCycle-0.1.1-macOS.zip">Download for Mac</a><a class="btn secondary" href="https://github.com/chrisdeweese/paste-cycle">View on GitHub</a></div>
   </div>
   <figure aria-label="Try PasteCycle with three sample copies">
     <div class="preview" role="status">
@@ -54,10 +187,13 @@
   </div>
 </section>
 <section class="section questions" id="privacy"><h2>Questions.</h2><div>
+  <details><summary>How do I paste an older clipboard item on a Mac?</summary><p>PasteCycle is a free clipboard history app for Mac. After copying several items, hold Command and tap V once for the newest item, twice for the previous one, and so on. Release Command to paste only the selected item, or press Esc to cancel.</p></details>
+  <details><summary>Which Macs can run PasteCycle?</summary><p>PasteCycle runs on Intel and Apple silicon Macs with macOS 15.4 or later. The official Mac download is signed and notarized by Apple.</p></details>
   <details><summary>Where does my clipboard history go?</summary><p>PasteCycle keeps up to 20 copies in memory on your Mac. The app makes no network requests. Quitting or putting your Mac to sleep clears that history, not your current system clipboard.</p></details>
   <details><summary>What about passwords?</summary><p>PasteCycle skips common confidential clipboard markers. Unmarked secrets can still appear in previews. Choose Pause &amp; Clear History in the menu bar before copying anything sensitive. <a href="https://github.com/chrisdeweese/paste-cycle/blob/main/docs/privacy.md">Privacy and limits</a></p></details>
   <details><summary>Can I still paste normally?</summary><p>Yes. One ⌘V pastes your latest copy. With two or more copies there’s a brief delay of 340 milliseconds after release to catch another press. Older items briefly replace your system clipboard before PasteCycle tries to restore the newest copy.</p></details>
   <details><summary>How do I turn it off?</summary><p>Click the clipboard in the menu bar to pause, clear history, or quit. You can also turn off Open at Login there. If a shortcut doesn’t work in your app, <a href="https://github.com/chrisdeweese/paste-cycle/issues/new">report it on GitHub</a> with sample text.</p></details>
+  <details><summary>Does this site use analytics?</summary><p>This website uses cookieless DataFast analytics for visits and download clicks. The demo uses sample text, not your clipboard. The Mac app has no analytics.</p></details>
 </div></section>
 </main>
 <footer class="page"><a class="maker" href="https://chrislaunches.com/"><img src="/chris.webp" width="32" height="32" alt=""><span><span class="muted">Made by</span> Chris DeWeese</span></a><a href="https://github.com/chrisdeweese/paste-cycle/releases">Releases</a></footer>
