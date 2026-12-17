@@ -1,8 +1,31 @@
 {
-  "headers": [{"source": "/(.*)","headers": [
-    {"key": "X-Content-Type-Options", "value": "nosniff"},
-    {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
-    {"key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), clipboard-read=(), clipboard-write=()"},
-    {"key": "Content-Security-Policy", "value": "default-src 'self'; img-src 'self' data:; script-src 'self' https://datafa.st; connect-src 'self' https://datafa.st; style-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"}
-  ]}]
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), clipboard-read=(), clipboard-write=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data:; script-src 'self' https://datafa.st; connect-src 'self' https://datafa.st; style-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/_x/:path*",
+      "destination": "https://analytics-collect.vercel.app/:path*"
+    }
+  ]
 }

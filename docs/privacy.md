@@ -10,6 +10,8 @@
 
 The PasteCycle website uses DataFast in cookieless mode to measure page visits, referral sources and download clicks. The demo uses sample text. The site's permissions policy disables clipboard access. The native Mac app does not include DataFast or send clipboard data to this website.
 
+The website also counts visits with Chris DeWeese's own first-party analytics. It keeps a random ID in a cookie for up to 400 days to tell a return visit from a new one and to connect visits across Chris DeWeese's other sites. It records the pages you view, the links and buttons you press, the site you came from, your device type and country. It doesn't store your IP address, isn't used for ads and isn't shared, and it's off when your browser sends Do Not Track or Global Privacy Control.
+
 ## Limits
 
 History holds up to 20 copies (16 MiB per copy, 64 MiB total payload). Entries can have multiple representations such as formatted text, images, and file references. A reference doesn't back up the original file. Unsupported or oversized items use the normal paste path instead of cycling.
